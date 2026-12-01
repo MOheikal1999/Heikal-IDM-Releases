@@ -15,7 +15,7 @@ A fast, modern, and lightweight download manager for Windows designed to acceler
 ### Option 1: Microsoft Store (Recommended)
 Install directly with automatic updates and verified security:
 
-<a href="	https://apps.microsoft.com/detail/9NPCD1ZJZGMJ">
+<a href="https://apps.microsoft.com/detail/9NPCD1ZJZGMJ">
   <img src="https://shields.io" alt="Get it from Microsoft Store" />
 </a>
 
